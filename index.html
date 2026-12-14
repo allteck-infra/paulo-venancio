@@ -73,9 +73,9 @@ nav .btn{min-height:42px;padding:0 20px}
 <div class="acts"><a class="btn solid" href="#reuniao">Agendar reunião comercial</a><a class="btn" href="#colecoes">Ver coleções</a></div>
 </div>
 <div class="stage" aria-hidden="false">
-<figure class="float s1"><img src="img/hero.jpg" alt="Frasco de perfume oud dourado entre pétalas de rosa"></figure>
-<figure class="float s2"><img src="img/importados.jpg" alt="Frasco de perfume âmbar com tampa dourada" loading="lazy"></figure>
-<figure class="float s3"><img src="img/splash.jpg" alt="Frasco de fragrância ao lado de flores vermelhas" loading="lazy"></figure>
+<figure class="float s1"><img src="https://images.pexels.com/photos/30618765/pexels-photo-30618765.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1600&h=1000" alt="Frasco de perfume oud dourado entre pétalas de rosa"></figure>
+<figure class="float s2"><img src="https://images.pexels.com/photos/1653085/pexels-photo-1653085.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=720&h=900" alt="Frasco de perfume âmbar com tampa dourada" loading="lazy"></figure>
+<figure class="float s3"><img src="https://images.pexels.com/photos/26600131/pexels-photo-26600131.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=720&h=900" alt="Frasco de fragrância ao lado de flores vermelhas" loading="lazy"></figure>
 <i class="dot float" style="width:14px;height:14px;left:12%;top:20%;--t:5s;--d:-26px"></i>
 <i class="dot float" style="width:8px;height:8px;left:86%;top:30%;--t:6s;--d:-20px"></i>
 <i class="dot float" style="width:10px;height:10px;left:52%;top:90%;--t:7s;--d:-18px"></i>
@@ -197,7 +197,7 @@ nav .btn{min-height:42px;padding:0 20px}
 </div>
 </div>
 </div>
-<div class="side"><figure class="float" style="--t:9s;--d:-14px"><img src="img/reuniao.jpg" alt="Frasco de perfume de vidro sobre tecido escuro" loading="lazy"></figure></div>
+<div class="side"><figure class="float" style="--t:9s;--d:-14px"><img src="https://images.pexels.com/photos/36779953/pexels-photo-36779953.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1000&h=1200" alt="Frasco de perfume de vidro sobre tecido escuro" loading="lazy"></figure></div>
 </div></section>
 
 <style>
@@ -253,10 +253,10 @@ footer p{margin:0;font-size:13px;color:var(--soft)}
 const WHATS=''; // número com DDI, ex.: 5521999999999
 const FOTO=''; // ex.: img/paulo.jpg
 const col=[
- {t:'Perfumes importados',d:'Fragrâncias de grife e lançamentos que o cliente já procura pelo nome. O carro-chefe de qualquer vitrine de perfumaria.',i:'img/importados.jpg',a:'Frasco de perfume âmbar com tampa dourada',k:[['Perfil','Grife e lançamentos'],['Ideal para','Perfumarias e boutiques']],g:'Mais procurados'},
- {t:'Perfumes árabes',d:'Frascos esculturais, oud, âmbar e alta fixação. A categoria que mais cresce nas lojas do Brasil.',i:'img/arabes.jpg',a:'Frasco de perfume árabe sobre superfície escura',k:[['Perfil','Oud, âmbar e especiarias'],['Ideal para','Perfumarias e lojas de presentes']],g:'Em alta'},
- {t:'Body splash',d:'Giro rápido e ticket acessível. Perfeito para presentes, datas especiais e compra por impulso.',i:'img/splash.jpg',a:'Frasco de fragrância ao lado de flores vermelhas',k:[['Perfil','Leve e perfumado'],['Ideal para','Lojas de cosméticos e presentes']],g:'Giro rápido'},
- {t:'Cosméticos para sobrancelhas',d:'Tintura e henna com fixador, em várias nuances, para salões, estúdios e lojas de beleza.',i:'img/beleza.jpg',a:'Tintura, pinça e acessórios de sobrancelha',k:[['Perfil','Tintura e henna'],['Ideal para','Salões e estúdios']],g:'Profissional'}
+ {t:'Perfumes importados',d:'Fragrâncias de grife e lançamentos que o cliente já procura pelo nome. O carro-chefe de qualquer vitrine de perfumaria.',i:'https://images.pexels.com/photos/1653085/pexels-photo-1653085.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=720&h=900',a:'Frasco de perfume âmbar com tampa dourada',k:[['Perfil','Grife e lançamentos'],['Ideal para','Perfumarias e boutiques']],g:'Mais procurados'},
+ {t:'Perfumes árabes',d:'Frascos esculturais, oud, âmbar e alta fixação. A categoria que mais cresce nas lojas do Brasil.',i:'https://images.pexels.com/photos/16239693/pexels-photo-16239693.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=720&h=900',a:'Frasco de perfume árabe sobre superfície escura',k:[['Perfil','Oud, âmbar e especiarias'],['Ideal para','Perfumarias e lojas de presentes']],g:'Em alta'},
+ {t:'Body splash',d:'Giro rápido e ticket acessível. Perfeito para presentes, datas especiais e compra por impulso.',i:'https://images.pexels.com/photos/26600131/pexels-photo-26600131.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=720&h=900',a:'Frasco de fragrância ao lado de flores vermelhas',k:[['Perfil','Leve e perfumado'],['Ideal para','Lojas de cosméticos e presentes']],g:'Giro rápido'},
+ {t:'Cosméticos para sobrancelhas',d:'Tintura e henna com fixador, em várias nuances, para salões, estúdios e lojas de beleza.',i:'https://images.pexels.com/photos/5128264/pexels-photo-5128264.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=720&h=900',a:'Tintura, pinça e acessórios de sobrancelha',k:[['Perfil','Tintura e henna'],['Ideal para','Salões e estúdios']],g:'Profissional'}
 ];
 document.getElementById('col').innerHTML=col.map((c,n)=>`<article class="pj"><div class="ph"><figure class="float" style="--t:${7+n}s;--d:-${12+n*3}px"><img src="${c.i}" alt="${c.a}" loading="lazy"></figure><span class="tag float">${c.g}</span></div><div><div class="n">0${n+1}</div><h3>${c.t}</h3><p>${c.d}</p><ul>${c.k.map(k=>`<li><span>${k[0]}</span>${k[1]}</li>`).join('')}</ul></div></article>`).join('');
 const steps=[['Reunião','Entendemos o perfil da sua loja e do seu público.'],['Catálogo e tabela','Você recebe o catálogo e a tabela de atacado.'],['Pedido','Montamos o pedido com o mix ideal para girar.'],['Reposição','Acompanhamos as vendas e sugerimos a reposição.']];
